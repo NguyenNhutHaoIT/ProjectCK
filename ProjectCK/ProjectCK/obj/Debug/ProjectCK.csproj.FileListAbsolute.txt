@@ -1,0 +1,12 @@
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.csproj.AssemblyReference.cache
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.Properties.Resources.resources
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.csproj.GenerateResource.cache
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.csproj.CoreCompileInputs.cache
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\bin\Debug\ProjectCK.exe.config
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\bin\Debug\ProjectCK.exe
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\bin\Debug\ProjectCK.pdb
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\bin\Debug\Guna.UI2.dll
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.csproj.Up2Date
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.exe
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.pdb
+D:\Ki1_Nam3\HQTcsdl\ProjectCK\ProjectCK\obj\Debug\ProjectCK.exe.config
